@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Global calming gradient and typography */
+body {
+  @apply min-h-screen overflow-x-hidden text-gray-800 bg-gradient-to-b from-emerald-50 to-sky-50 antialiased;
+}
+
+/* Shared button style */
+button {
+  @apply rounded-xl bg-emerald-500 text-white px-4 py-2 font-semibold shadow-md hover:bg-emerald-600 transition-all duration-500 ease-out focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2;
+}
+
+/* Card utility */
+.card {
+  @apply bg-white/80 p-6 rounded-2xl shadow-lg transition-all duration-500 ease-out hover:shadow-2xl backdrop-blur;
+}
